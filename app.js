@@ -55,5 +55,4 @@ exibirMensagemInicial();
       tentativas = 1;
       exibirMensagemInicial();
     }
-
 document.getElementById('reiniciar').addEventListener('click', reiniciarJogo);
